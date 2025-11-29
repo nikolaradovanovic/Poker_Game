@@ -1,0 +1,68 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* html,
+body {
+  height: 100%; 
+} */
+
+.card-holder {
+  margin: 200px auto;
+  width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  /* border: 2px solid red; */
+}
+
+.img-holder {
+  position: relative;
+  width: 233px;
+  height: 333px;
+}
+.front {
+  height: 333px;
+  width: 233px;
+  position: absolute;
+  backface-visibility: hidden;
+  transform: perspective(900px) rotate(180deg);
+}
+
+.front img,
+.back img {
+  height: 333px;
+  width: 233px;
+}
+
+.back {
+  width: 233px;
+  height: 333px;
+  position: absolute;
+  backface-visibility: hidden;
+}
+
+.button-holder {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+button {
+  font-size: 30px;
+  padding: 30px 60px;
+  font-weight: bold;
+  margin-top: -100px;
+  color: red;
+}
+
+.selected {
+  top: 50px;
+}
+
+.cardWin {
+  outline: 5px solid green;
+  box-shadow: 0 0 30px green;
+  border-radius: 8px;
+}
